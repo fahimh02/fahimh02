@@ -14,8 +14,8 @@ I build internal business apps: request forms, approval screens, booking systems
 | **Back end** | `ASP.NET Core` `Entity Framework Core` `REST APIs` `JWT authentication` |
 | **Database** | `SQL Server` |
 
-### Code you can read
+### Languages I work in most
 
-**[Product manager: ASP.NET Core + React](https://github.com/fahimh02/.NET_Core-with-react)**<br>
-A full-stack app for managing products and categories, with JWT sign-in and admin and user roles.<br>
-`ASP.NET Core 6` `EF Core` `SQL Server` `React 18` `TypeScript` `Vite` `Tailwind CSS`
+<img src="./assets/languages.svg" alt="Bar chart of my repositories by main language: TypeScript 23, C# 5, JavaScript 5." width="100%">
+
+TypeScript is the main language in 23 of the 33 repositories where GitHub detects one, public and private.
